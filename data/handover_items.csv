@@ -1,0 +1,9 @@
+workstream,item,vendor_owner,internal_owner,status,due_date,access_gap,dependency,risk_level,next_action
+Datorama,Confirm data stream ownership,Agency Ops,Andrej,In Progress,2026-05-24,false,stream inventory,High,Book ownership review with agency and BI owner
+GA4,Transfer tracking documentation,Tagging Agency,,Blocked,2026-05-29,true,GTM access,Critical,Confirm internal owner and request documentation export
+BigQuery,Validate export access,Data Partner,Analytics Engineer,Not Started,2026-06-03,true,Google Cloud IAM,High,Request dataset viewer and job viewer access
+Dashboard QA,Monthly QA checklist handover,BI Vendor,Andrej,In Progress,2026-05-31,false,KPI dictionary,Medium,Review open QA exceptions
+Retailer Reporting,Map retailer sales files,Commerce Agency,Sales Ops,Done,2026-05-20,false,S3 bucket inventory,Low,Archive mapping notes in handover folder
+Media Reporting,Confirm paid media naming rules,Media Agency,Marketing Ops,At Risk,2026-05-27,false,campaign taxonomy,High,Resolve naming exceptions before final report
+Access,Remove inactive vendor users,Agency Ops,IT Support,Not Started,2026-06-10,true,user list,Medium,Prepare access removal list
+Documentation,Create final runbook,,Andrej,Blocked,2026-05-23,false,all workstreams,Critical,

@@ -1,0 +1,2 @@
+workstream,item,vendor_owner,internal_owner,status,due_date,access_gap,dependency,risk_level,next_action
+Example Workstream,Example handover item,Vendor Owner,Internal Owner,Not Started,2026-06-01,false,Dependency name,Medium,Define next action
